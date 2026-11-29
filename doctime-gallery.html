@@ -1,203 +1,212 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width,initial-scale=1.0" />
-  <title>DocTime Gallery | Rifki Yudika Perdana</title>
-  <link rel="icon" href="favicon.svg?v=8" type="image/svg+xml" />
-  <link rel="icon" href="favicon.ico?v=8" sizes="48x48" />
-  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=8" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
-  <style>
-    /* Narrower grid for portrait mobile screenshots */
-    @media (min-width: 640px) { .gal-grid-mobile { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); } }
-    @media (max-width: 639px) { .gal-grid-mobile { grid-template-columns: repeat(2, 1fr); } }
-  </style>
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,viewport-fit=cover" />
+    <title>DocTime Gallery | Rifki Yudika Perdana</title>
+    <meta
+      name="description"
+      content="UI/UX mobile app design gallery for DocTime healthcare appointment scheduling by Rifki Yudika Perdana."
+    />
+    <meta name="theme-color" content="#000000" />
+    <link rel="icon" href="favicon.svg?v=8" type="image/svg+xml" />
+    <link rel="icon" href="favicon.ico?v=8" sizes="48x48" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png?v=8" />
+    <link rel="stylesheet" href="gallery.css" />
+  </head>
+  <body>
+    <a class="skip" href="#gallery-content">Skip to gallery</a>
 
-<header class="gal-header">
-  <a href="index.html" class="back-btn">
-    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
-    Back to Portfolio
-  </a>
-  <span class="gal-brand"><span>Rifki Yudika</span> - Gallery</span>
-</header>
+    <header class="gal-header">
+      <nav class="gal-nav g" aria-label="Gallery navigation">
+        <a href="index.html#projects" class="back-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <path d="M19 12H5M12 5l-7 7 7 7" />
+          </svg>
+          Back to Portfolio
+        </a>
+        <span class="gal-brand"><span>Rifki Yudika</span> - Gallery</span>
+      </nav>
+    </header>
 
-<div class="gal-hero">
-  <div class="gal-badge">UI/UX Design</div>
-  <h1 class="gal-title">DocTime</h1>
-  <p class="gal-sub">UI/UX Mobile App Design</p>
-  <p class="gal-desc">Designed a mobile application mockup focused on appointment scheduling and healthcare-related user flow. The design emphasizes clean layout, simple navigation, and user-friendly interaction.</p>
-  <div class="gal-tags">
-    <span class="gal-tag">Figma</span>
-    <span class="gal-tag">UI/UX</span>
-    <span class="gal-tag">Mobile App</span>
-    <span class="gal-tag">Prototype</span>
-  </div>
-</div>
+    <main id="gallery-content">
+      <section class="gal-hero" aria-labelledby="gal-title">
+        <div class="gal-hero-card g">
+          <div class="gal-badge">UI/UX Design</div>
+          <h1 id="gal-title" class="gal-title">DocTime</h1>
+          <p class="gal-sub">UI/UX Mobile App Design</p>
+          <p class="gal-desc">
+            Designed a mobile application mockup focused on appointment scheduling and healthcare-related user flow. The design emphasizes clean layout, simple navigation, and user-friendly interaction.
+          </p>
+          <div class="gal-tags">
+            <span class="gal-tag">Figma</span>
+            <span class="gal-tag">UI/UX</span>
+            <span class="gal-tag">Mobile App</span>
+            <span class="gal-tag">Prototype</span>
+          </div>
+        </div>
+      </section>
 
-<div class="gal-section">
-  <!-- Patient View -->
-  <p class="gal-section-title">Patient View</p>
-  <div class="gal-grid gal-grid-mobile">
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Launch Screen.png" alt="Launch Screen" /></div>
-      <p class="img-label">1. Launch Screen</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Masuk.png" alt="Login" /></div>
-      <p class="img-label">2. Login</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/gagal login.png" alt="Login Failed" /></div>
-      <p class="img-label">3. Login Failed</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Minta Otp.png" alt="Request OTP" /></div>
-      <p class="img-label">4. Request OTP</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Buat Akun.png" alt="Create Account" /></div>
-      <p class="img-label">5. Create Account</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Buat Akun-1.png" alt="Create Account Step 2" /></div>
-      <p class="img-label">6. Create Account (Step 2)</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Buat Akun-2.png" alt="Create Account Step 3" /></div>
-      <p class="img-label">7. Create Account (Step 3)</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Buat Akun-3.png" alt="Create Account Step 4" /></div>
-      <p class="img-label">8. Create Account (Step 4)</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/daftar berhasil.png" alt="Registration Successful" /></div>
-      <p class="img-label">9. Registration Successful</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/salah pendaftaran.png" alt="Registration Error" /></div>
-      <p class="img-label">10. Registration Error</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Beranda.png" alt="Home" /></div>
-      <p class="img-label">11. Home</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Beranda Janji Mendatang.png" alt="Upcoming Appointments" /></div>
-      <p class="img-label">12. Home - Upcoming Appointments</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Cari Dokter.png" alt="Find Doctor" /></div>
-      <p class="img-label">13. Find Doctor</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Jadwal Dokter.png" alt="Select Doctor Schedule" /></div>
-      <p class="img-label">14. Select Doctor Schedule</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Jadwal Dokter (Jadwal Penuh).png" alt="Schedule Full" /></div>
-      <p class="img-label">15. Schedule Full</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Janji Temu (Aktif).png" alt="Active Appointment" /></div>
-      <p class="img-label">16. Active Appointment</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Booking Berhasil.png" alt="Booking Confirmed" /></div>
-      <p class="img-label">17. Booking Confirmed</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/berhasil.png" alt="Confirmation Success" /></div>
-      <p class="img-label">18. Confirmation Success</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Lihat QR.png" alt="View QR Code" /></div>
-      <p class="img-label">19. View QR Code</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Janji Temu (Batalkan janji).png" alt="Cancel Appointment" /></div>
-      <p class="img-label">20. Cancel Appointment</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Janji Temu (Batalkan janji)-1.png" alt="Cancellation Confirmation" /></div>
-      <p class="img-label">21. Cancellation Confirmation</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Janji Temu (Dibatalkan).png" alt="Appointment Cancelled" /></div>
-      <p class="img-label">22. Appointment Cancelled</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Janji Temu (Selesai).png" alt="Appointment Completed" /></div>
-      <p class="img-label">23. Appointment Completed</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Janji Temu (Telah dibatalkan).png" alt="Status Cancelled" /></div>
-      <p class="img-label">24. Status Cancelled</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Histori.png" alt="Appointment History" /></div>
-      <p class="img-label">25. Appointment History</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Notifikasi.png" alt="Notifications" /></div>
-      <p class="img-label">26. Notifications</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Profil.png" alt="Patient Profile" /></div>
-      <p class="img-label">27. Patient Profile</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Edit Profil-1.png" alt="Edit Profile" /></div>
-      <p class="img-label">28. Edit Profile</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Edit Profil (berhasil).png" alt="Profile Updated" /></div>
-      <p class="img-label">29. Profile Updated</p>
-    </div>
-  </div>
+      <section class="gal-section" aria-label="Project screenshots">
+        <h2 class="gal-section-title">Patient View</h2>
+        <div class="gal-grid gal-grid-mobile">
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Launch Screen.png" alt="Launch Screen" /></div>
+            <p class="img-label">1. Launch Screen</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Masuk.png" alt="Login" /></div>
+            <p class="img-label">2. Login</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/gagal login.png" alt="Login Failed" /></div>
+            <p class="img-label">3. Login Failed</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Minta Otp.png" alt="Request OTP" /></div>
+            <p class="img-label">4. Request OTP</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Buat Akun.png" alt="Create Account" /></div>
+            <p class="img-label">5. Create Account</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Buat Akun-1.png" alt="Create Account Step 2" /></div>
+            <p class="img-label">6. Create Account (Step 2)</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Buat Akun-2.png" alt="Create Account Step 3" /></div>
+            <p class="img-label">7. Create Account (Step 3)</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Buat Akun-3.png" alt="Create Account Step 4" /></div>
+            <p class="img-label">8. Create Account (Step 4)</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/daftar berhasil.png" alt="Registration Successful" /></div>
+            <p class="img-label">9. Registration Successful</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/salah pendaftaran.png" alt="Registration Error" /></div>
+            <p class="img-label">10. Registration Error</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Beranda.png" alt="Home" /></div>
+            <p class="img-label">11. Home</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Beranda Janji Mendatang.png" alt="Upcoming Appointments" /></div>
+            <p class="img-label">12. Home - Upcoming Appointments</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Cari Dokter.png" alt="Find Doctor" /></div>
+            <p class="img-label">13. Find Doctor</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Jadwal Dokter.png" alt="Select Doctor Schedule" /></div>
+            <p class="img-label">14. Select Doctor Schedule</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Jadwal Dokter (Jadwal Penuh).png" alt="Schedule Full" /></div>
+            <p class="img-label">15. Schedule Full</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Janji Temu (Aktif).png" alt="Active Appointment" /></div>
+            <p class="img-label">16. Active Appointment</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Booking Berhasil.png" alt="Booking Confirmed" /></div>
+            <p class="img-label">17. Booking Confirmed</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/berhasil.png" alt="Confirmation Success" /></div>
+            <p class="img-label">18. Confirmation Success</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Lihat QR.png" alt="View QR Code" /></div>
+            <p class="img-label">19. View QR Code</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Janji Temu (Batalkan janji).png" alt="Cancel Appointment" /></div>
+            <p class="img-label">20. Cancel Appointment</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Janji Temu (Batalkan janji)-1.png" alt="Cancellation Confirmation" /></div>
+            <p class="img-label">21. Cancellation Confirmation</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Janji Temu (Dibatalkan).png" alt="Appointment Cancelled" /></div>
+            <p class="img-label">22. Appointment Cancelled</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Janji Temu (Selesai).png" alt="Appointment Completed" /></div>
+            <p class="img-label">23. Appointment Completed</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Janji Temu (Telah dibatalkan).png" alt="Status Cancelled" /></div>
+            <p class="img-label">24. Status Cancelled</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Histori.png" alt="Appointment History" /></div>
+            <p class="img-label">25. Appointment History</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Notifikasi.png" alt="Notifications" /></div>
+            <p class="img-label">26. Notifications</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Profil.png" alt="Patient Profile" /></div>
+            <p class="img-label">27. Patient Profile</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Edit Profil-1.png" alt="Edit Profile" /></div>
+            <p class="img-label">28. Edit Profile</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Edit Profil (berhasil).png" alt="Profile Updated" /></div>
+            <p class="img-label">29. Profile Updated</p>
+          </div>
+        </div>
 
-  <!-- Doctor View -->
-  <p class="gal-section-title" style="margin-top: 48px;">Doctor View</p>
-  <div class="gal-grid gal-grid-mobile">
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Launch Screen (Dokter).png" alt="Doctor Launch Screen" /></div>
-      <p class="img-label">1. Launch Screen (Doctor)</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Masuk (Dokter).png" alt="Doctor Login" /></div>
-      <p class="img-label">2. Login (Doctor)</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Beranda (Dokter).png" alt="Doctor Home" /></div>
-      <p class="img-label">3. Doctor Home</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Beranda (Check-in) (Dokter).png" alt="Patient Check-in" /></div>
-      <p class="img-label">4. Patient Check-in</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Beranda (Menunggu) (Dokter).png" alt="Patients Waiting" /></div>
-      <p class="img-label">5. Patients Waiting</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Beranda (Selesai) (Dokter).png" alt="Consultation Completed" /></div>
-      <p class="img-label">6. Consultation Completed</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Slot (Dokter).png" alt="Manage Doctor Slots" /></div>
-      <p class="img-label">7. Manage Doctor Slots</p>
-    </div>
-    <div class="img-card">
-      <div class="img-wrap"><img loading="lazy" src="assets/projects/doctime/Profil (Dokter).png" alt="Doctor Profile" /></div>
-      <p class="img-label">8. Doctor Profile</p>
-    </div>
-  </div>
-</div>
+        <h2 class="gal-section-title">Doctor View</h2>
+        <div class="gal-grid gal-grid-mobile">
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Launch Screen (Dokter).png" alt="Doctor Launch Screen" /></div>
+            <p class="img-label">1. Launch Screen (Doctor)</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Masuk (Dokter).png" alt="Doctor Login" /></div>
+            <p class="img-label">2. Login (Doctor)</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Beranda (Dokter).png" alt="Doctor Home" /></div>
+            <p class="img-label">3. Doctor Home</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Beranda (Check-in) (Dokter).png" alt="Patient Check-in" /></div>
+            <p class="img-label">4. Patient Check-in</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Beranda (Menunggu) (Dokter).png" alt="Patients Waiting" /></div>
+            <p class="img-label">5. Patients Waiting</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Beranda (Selesai) (Dokter).png" alt="Consultation Completed" /></div>
+            <p class="img-label">6. Consultation Completed</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Slot (Dokter).png" alt="Manage Doctor Slots" /></div>
+            <p class="img-label">7. Manage Doctor Slots</p>
+          </div>
+          <div class="img-card">
+            <div class="img-wrap"><img loading="lazy" decoding="async" src="assets/projects/doctime/Profil (Dokter).png" alt="Doctor Profile" /></div>
+            <p class="img-label">8. Doctor Profile</p>
+          </div>
+        </div>
+      </section>
+    </main>
 
-<footer class="gal-footer">© 2026 Rifki Yudika Perdana. All rights reserved.</footer>
-</body>
+    <footer class="gal-footer">© 2026 Rifki Yudika Perdana. All rights reserved.</footer>
+    <script src="gallery.js" defer></script>
+  </body>
 </html>
