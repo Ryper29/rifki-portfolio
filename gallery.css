@@ -357,6 +357,17 @@ main,
   filter: brightness(1.18);
 }
 
+.gal-source-sec {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.28);
+}
+
+.gal-source-sec:hover {
+  filter: none;
+  border-color: var(--o);
+  background: rgba(241, 96, 1, 0.14);
+}
+
 .gal-source-ic {
   width: 36px;
   height: 36px;
